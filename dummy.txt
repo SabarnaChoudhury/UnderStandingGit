@@ -1,5 +1,2 @@
 Direct changes at remote
-aaaaaaaaaaaaaaaaaaaaavvvvvvvvvvvvvvvvvfffffffffffffffff
-
-
-ufuvuybuihiu
+We'll now understand how to raise a PR.
